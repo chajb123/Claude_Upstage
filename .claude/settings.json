@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/c/Temp/claude_ocr_1day/venv/Scripts/python /c/Temp/claude_ocr_1day/scripts/update_prd.py 2>/dev/null || true",
+            "async": true
+          }
+        ]
+      }
+    ]
+  }
+}
